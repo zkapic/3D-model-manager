@@ -3,7 +3,7 @@ import { getFirestore } from "firebase/firestore";
 
 
 const firebaseConfig = {
-  apiKey: "AIzaSyC9scYpT5xI8EcaEB_u4LQyeDNWYl6zQY8",
+  apiKey: "YourApiKeyHere",
   authDomain: "ncll-5356c.firebaseapp.com",
   projectId: "ncll-5356c",
   storageBucket: "ncll-5356c.firebasestorage.app",
@@ -15,3 +15,4 @@ const firebaseConfig = {
 const app = initializeApp(firebaseConfig);
 
 export const db = getFirestore(app);
+
